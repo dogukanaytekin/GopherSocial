@@ -1,0 +1,16 @@
+.envrc
+*.env
+.env*
+
+# Go build output
+/bin/
+*.exe
+/api
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Claude Code
+.claude/
